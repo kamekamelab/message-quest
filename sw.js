@@ -1,5 +1,5 @@
 const CACHE='message-quest-v0.1.0-pages';
-const ASSETS=['./','./index.html','./app.css','./app.js','./manifest.webmanifest','./icon.svg'];
+const ASSETS=['./','./index.html','./app.css','./boot.js','./app.js','./manifest.webmanifest','./icon.svg'];
 self.addEventListener('install',event=>{
   event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(ASSETS)).then(()=>self.skipWaiting()));
 });
