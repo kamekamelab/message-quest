@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+  <meta name="theme-color" content="#fff8ea">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <title>MESSAGE QUEST</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="topbar">
+  <button id="homeBtn" class="round" aria-label="ホーム">🏠</button>
+  <div><strong>MESSAGE QUEST</strong><small id="missionLabel">ミッションを えらぼう</small></div>
+  <button id="teacherBtn" class="round" aria-label="せんせい設定">⚙️</button>
+</header>
+<main id="app"></main>
+<dialog id="teacherDialog">
+  <form method="dialog">
+    <h2>せんせい せってい</h2>
+    <label class="setting"><span>うごきを ゆっくり</span><input id="slowMotion" type="checkbox"></label>
+    <label class="setting"><span>うごきを へらす</span><input id="reduceMotion" type="checkbox"></label>
+    <label class="setting"><span>かおしゃしんモード</span><input id="cameraAllowed" type="checkbox" checked></label>
+    <label class="setting"><span>LEVEL 1 背景の目安</span><select id="backgroundTarget"><option>2</option><option selected>3</option></select></label>
+    <p class="note">顔写真はQUEST中のメモリだけで使用し、作品や端末の保存領域には保存しません。</p>
+    <button class="primary" value="close">とじる</button>
+  </form>
+</dialog>
+<script type="module" src="app.js"></script>
+</body>
+</html>
