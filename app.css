@@ -15,3 +15,14 @@ body:has(#rebuildBoard) .topbar{display:none}
 .screen:has(#rebuildBoard)>.rebuildStatus{position:absolute;left:50%;bottom:calc(env(safe-area-inset-bottom) + 82px);transform:translateX(-50%);z-index:122;margin:0;padding:8px 18px;border-radius:999px;background:rgba(255,255,255,.92);box-shadow:0 5px 18px rgba(0,0,0,.16);white-space:nowrap;font-size:clamp(1.05rem,2.8vw,1.5rem)}
 .screen:has(#rebuildBoard)>#rebuildButtons{position:absolute;left:0;right:0;bottom:0;z-index:123;margin:0;padding:10px max(12px,env(safe-area-inset-right)) calc(env(safe-area-inset-bottom) + 10px) max(12px,env(safe-area-inset-left));background:linear-gradient(to top,rgba(255,248,234,.98) 0%,rgba(255,248,234,.86) 72%,rgba(255,248,234,0) 100%)}
 @media(max-width:720px){.screen:has(#rebuildBoard) #rebuildBoard{min-height:0}.screen:has(#rebuildBoard)>.rebuildStatus{bottom:calc(env(safe-area-inset-bottom) + 132px)}.screen:has(#rebuildBoard)>#rebuildButtons{gap:7px}.screen:has(#rebuildBoard)>#rebuildButtons button{min-height:48px;padding:10px 13px}}
+
+/* Classroom: controls only */
+@media screen {
+  :root { --ur-ink:#223945; --ur-bar:#e6f1f6; --ur-key:#fff0ad; --ur-border:#53646e; --ur-focus:#245a7e; }
+  header.topbar { background-color:var(--ur-bar); color:var(--ur-ink); border-radius:16px; }
+  header.topbar .round { border-color:var(--ur-border); border-radius:14px; color:var(--ur-ink); background-color:#fff; }
+  header.topbar .round:focus-visible { outline:4px solid var(--ur-focus); outline-offset:2px; }
+  header.topbar .round:active { background-color:var(--ur-key); }
+  header.topbar .round { min-height:44px; min-width:44px; }
+  header.topbar { border-radius:0; } header.topbar #teacherBtn { background:var(--ur-key); }
+}
