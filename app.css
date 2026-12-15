@@ -26,3 +26,17 @@ body:has(#rebuildBoard) .topbar{display:none}
   header.topbar .round { min-height:44px; min-width:44px; }
   header.topbar { border-radius:0; } header.topbar #teacherBtn { background:var(--ur-key); }
 }
+
+
+/* Keep unrelated teacher controls visually separate on narrow and wide screens. */
+#teacherDialog form { display:grid; gap:.7rem; }
+#teacherDialog form > h2 { margin:0 0 .5rem; }
+#teacherDialog form > .setting {
+  min-block-size:44px;
+  padding:.75rem;
+  border:1px solid var(--line);
+  border-radius:12px;
+}
+#teacherDialog form > .note { margin:.45rem 0 .25rem; }
+#teacherDialog form > :is(#printHelpWords, #printArtwork) { inline-size:100%; margin:0; }
+#teacherDialog form > button[value="close"] { margin:.6rem 0 0; justify-self:end; }
